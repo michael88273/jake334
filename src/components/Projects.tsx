@@ -90,6 +90,27 @@ const projects = [
     live: 'https://www.guidelinecentral.com/',
     image: '/19.jpg',
   },
+
+  {
+    title: 'Ecommerce Platform',
+    description: 'This platform is an online floral retail and ordering system, developed with a robust backend to manage products, orders and customer interactions with reliable, scalable performance.',
+    tags: ['C#', '.Net', 'AWS', 'Bootstrap','jQuery'],
+    categories: ['📈 Tableau'],
+    github: 'https://github.com/dineshbarri/Titanic-Survivors-Analysis-Dashboard',
+    live: 'https://www.hemetflorist.com/',
+    image: '/Screenshot_14.jpg',
+  },
+
+  {
+    title: 'SISBARROVW',
+    description: 'Collaborated with team members to develop and maintain web applications using C# and .NET, delivering reliable and user friendly solutions.',
+    tags: ['C#', '.Net', 'Bootstrap', 'jQuery'],
+    categories: ['📊 PowerBI', '🧠 ML & Data Science', '💾 SQL'],
+    github: 'https://github.com/dineshbarri/ireland-hotel-pricing-ratings-analysis',
+    live: 'https://www.sisbarrovw.com/',
+    image: '/Screenshot_10.jpg',
+  },
+
   // {
   //   title: 'Retail Pulse Dashboard',
   //   description: 'Comprehensive analytics platform empowering business leaders to explore sales, profit, and order trends across categories, time, and regions. Built with Tableau for actionable insights.',
